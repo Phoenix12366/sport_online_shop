@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "273800552705",
+    "firebase_url": "https://phoenix-10ca3-default-rtdb.firebaseio.com",
+    "project_id": "phoenix-10ca3",
+    "storage_bucket": "phoenix-10ca3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273800552705:android:e460bbdc4c2adafa76bb00",
+        "android_client_info": {
+          "package_name": "com.example.figma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC8F-OS9JPWiOGciSAcEq_7fdBfLDuD7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273800552705:android:ab3ecdffd0a1ec7476bb00",
+        "android_client_info": {
+          "package_name": "com.example.figma_test_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC8F-OS9JPWiOGciSAcEq_7fdBfLDuD7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273800552705:android:ca19ae6c057451f576bb00",
+        "android_client_info": {
+          "package_name": "phoenix.figma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC8F-OS9JPWiOGciSAcEq_7fdBfLDuD7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

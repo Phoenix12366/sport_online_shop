@@ -1,0 +1,257 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#48B2E7">
+
+    <!-- Верхняя часть: Профиль -->
+    <LinearLayout
+        android:id="@+id/profile_header"
+        android:layout_width="408dp"
+        android:layout_height="209dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Аватар пользователя -->
+        <ImageView
+            android:id="@+id/profie_avatar"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:src="@drawable/ellipse_909" />
+
+        <!-- Имя пользователя -->
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Эмануэль Кверти"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Левое меню -->
+
+    <Button
+        android:id="@+id/profile"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Профиль"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewLine"
+        app:layout_constraintStart_toEndOf="@+id/profile_img"
+        app:layout_constraintTop_toBottomOf="@+id/profile_header"
+        tools:ignore="NotSibling" />
+
+    <Button
+        android:id="@+id/settings"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Настройки"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewLine"
+        app:layout_constraintTop_toBottomOf="@+id/notifications"
+        tools:ignore="MissingConstraints" />
+
+    <ImageButton
+        android:id="@+id/settings_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:layout_marginEnd="18dp"
+
+        android:background="#48B2E7"
+        android:src="@drawable/settings"
+        app:layout_constraintEnd_toStartOf="@+id/settings"
+        app:layout_constraintTop_toBottomOf="@+id/bell_img" />
+
+    <ImageButton
+        android:id="@+id/bell_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:layout_marginEnd="19dp"
+        android:background="#48B2E7"
+        android:src="@drawable/bell"
+        app:layout_constraintEnd_toStartOf="@+id/notifications"
+        app:layout_constraintTop_toBottomOf="@+id/orders_img" />
+
+    <Button
+        android:id="@+id/notifications"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Уведомления"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewLine"
+        app:layout_constraintTop_toBottomOf="@+id/orders" />
+
+    <Button
+        android:id="@+id/orders"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Заказы"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewLine"
+        app:layout_constraintTop_toBottomOf="@+id/button6" />
+
+    <ImageButton
+        android:id="@+id/orders_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="17dp"
+        android:background="#48B2E7"
+        android:src="@drawable/group__1_"
+        app:layout_constraintEnd_toStartOf="@+id/orders"
+        app:layout_constraintTop_toBottomOf="@+id/favourites_img" />
+
+    <ImageButton
+        android:id="@+id/favourites_img"
+        android:layout_width="18dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="45dp"
+        android:layout_marginEnd="19dp"
+        android:background="#48B2E7"
+        android:src="@drawable/path"
+        app:layout_constraintEnd_toStartOf="@+id/button6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/trash_img" />
+
+    <Button
+        android:id="@+id/button6"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="151dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Избранное"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/trash" />
+
+    <ImageButton
+        android:id="@+id/trash_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="45dp"
+        android:layout_marginEnd="14dp"
+        android:background="#48B2E7"
+        app:layout_constraintEnd_toStartOf="@+id/trash"
+        app:layout_constraintTop_toBottomOf="@+id/profile_img"
+        app:srcCompat="@drawable/resource__" />
+
+    <ImageButton
+        android:id="@+id/profile_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        android:background="#48B2E7"
+        android:src="@drawable/icon__2_"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_header" />
+
+    <Button
+        android:id="@+id/trash"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Корзина"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewLine"
+        app:layout_constraintTop_toBottomOf="@+id/profile" />
+
+    <ImageView
+        android:id="@+id/imageViewLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="260dp"
+        android:src="@drawable/home_1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.78" />
+
+    <ImageButton
+        android:id="@+id/exit_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="21dp"
+        android:layout_marginBottom="72dp"
+        android:background="#48B2E7"
+        android:src="@drawable/exit"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/exit" />
+
+    <Button
+        android:id="@+id/exit"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="57dp"
+        android:backgroundTint="#48B2E7"
+        android:gravity="left|center_vertical"
+        android:text="Выйти"
+        android:textAllCaps="false"
+        android:textColor="@color/white1"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/imageViewLine" />
+
+    <!-- Контент справа -->
+    <FrameLayout
+        android:id="@+id/content_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/profile_header">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="260dp"
+            android:src="@drawable/home_1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.78" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

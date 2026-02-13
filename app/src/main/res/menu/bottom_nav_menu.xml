@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/home_2"
+        android:title="" />
+    <item
+        android:id="@+id/navigation_lovely"
+        android:icon="@drawable/a_serdse"
+        android:title=""/>
+    <item
+        android:id="@+id/navigation_notices"
+        android:icon="@drawable/icon_bell"
+        android:title=""/>
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/frame"
+        android:title=""/>
+</menu>
